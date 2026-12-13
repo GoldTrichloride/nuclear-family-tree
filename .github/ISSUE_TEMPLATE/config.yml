@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General Questions / Q&A
+    url: https://github.com/GoldTrichloride/nuclear-family-tree/discussions/categories/q-a
+    about: For general nuclear physics and usage questions, please use Discussions instead of Issues.
