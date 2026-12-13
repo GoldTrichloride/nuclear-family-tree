@@ -1,0 +1,28 @@
+name: Data / Graphic Error Report
+description: Report wrong nuclide data, decay mode, typo, arrow or diagram error
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before submitting:** General questions go to Discussions Q&A, not here.
+        普通提问请到 Discussions 的 Q&A。
+  - type: input
+    id: item
+    attributes:
+      label: Nuclide / Diagram
+      placeholder: e.g. U‑238 decay chain, branch arrow
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong
+      placeholder: Describe the error, expected correct value / appearance
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Reference source (if available)
+      placeholder: Nuclear data sheet, literature, link
