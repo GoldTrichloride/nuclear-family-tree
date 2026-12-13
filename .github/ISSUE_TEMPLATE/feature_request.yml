@@ -1,0 +1,13 @@
+name: Feature / Diagram Proposal
+description: Suggest new decay series, layout adjustment, legend or visual improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Describe the decay diagram or feature you want added or improved.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
